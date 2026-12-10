@@ -1,12 +1,31 @@
 {
- "generated": "2026-12-09T17:10:14.921814+00:00",
+ "generated": "2026-12-10T18:44:01.597840+00:00",
  "log": [
   "de Berlin handwerk: FEHLER Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
-  "de Hamburg praxis: FEHLER Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
+  "de Hamburg praxis: 0 neu",
   "us Austin, Texas handwerk: FEHLER Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
-  "us Denver, Colorado dienstleister: FEHLER Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
-  "uk Manchester gastro: FEHLER Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
+  "us Denver, Colorado dienstleister: 0 neu",
+  "uk Manchester gastro: 1 neu",
   "au Brisbane immobilien: 0 neu"
  ],
- "leads": []
+ "leads": [
+  {
+   "firma": "Inspire Café",
+   "telefon": "+441618505717",
+   "email": "bookings@lev-inspire.org.uk",
+   "website": "https://www.lev-inspire.org.uk/eat-here/",
+   "branche": "gastro",
+   "markt": "uk",
+   "land": "United Kingdom",
+   "stadt": "Manchester",
+   "sprache": "en",
+   "quelle": "osm:node/1429281792",
+   "typ": "cafe",
+   "neu": false,
+   "notizen": "Typ: cafe\nAdresse: Stockport Road 747, Manchester",
+   "lat": 53.4479738,
+   "lon": -2.1914991,
+   "_ts": 1796928241.597835
+  }
+ ]
 }
