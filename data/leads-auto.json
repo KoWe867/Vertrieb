@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T18:44:01.597840+00:00",
+ "generated": "2026-12-11T19:58:11.268924+00:00",
  "log": [
-  "de Berlin handwerk: FEHLER Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
-  "de Hamburg praxis: 0 neu",
+  "de Berlin handwerk: 0 neu",
+  "de Hamburg praxis: FEHLER Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
   "us Austin, Texas handwerk: FEHLER Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
   "us Denver, Colorado dienstleister: 0 neu",
-  "uk Manchester gastro: 1 neu",
-  "au Brisbane immobilien: 0 neu"
+  "uk Manchester gastro: 0 neu",
+  "au Brisbane immobilien: FEHLER Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)"
  ],
  "leads": [
   {
