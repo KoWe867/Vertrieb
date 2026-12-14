@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T19:58:11.268924+00:00",
+ "generated": "2026-12-14T19:52:44.345332+00:00",
  "log": [
-  "de Berlin handwerk: 0 neu",
-  "de Hamburg praxis: FEHLER Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
+  "de Berlin handwerk: FEHLER Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
+  "de Hamburg praxis: 0 neu",
   "us Austin, Texas handwerk: FEHLER Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
   "us Denver, Colorado dienstleister: 0 neu",
-  "uk Manchester gastro: 0 neu",
-  "au Brisbane immobilien: FEHLER Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)"
+  "uk Manchester gastro: FEHLER Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
+  "au Brisbane immobilien: 1 neu"
  ],
  "leads": [
   {
@@ -26,6 +26,24 @@
    "lat": 53.4479738,
    "lon": -2.1914991,
    "_ts": 1796928241.597835
+  },
+  {
+   "firma": "Rent My Property",
+   "telefon": "+61 7 3816 1555",
+   "email": "info@rentmyproperty.com.au",
+   "website": "https://rentmyproperty.com.au/",
+   "branche": "immobilien",
+   "markt": "au",
+   "land": "Australia",
+   "stadt": "Brisbane",
+   "sprache": "en",
+   "quelle": "osm:node/14488387973",
+   "typ": "estate_agent",
+   "neu": false,
+   "notizen": "Typ: estate_agent\nAdresse: Ipswich Road 48, Brisbane",
+   "lat": -27.4888636,
+   "lon": 153.0361489,
+   "_ts": 1797277964.345328
   }
  ]
 }
