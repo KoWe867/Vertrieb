@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-22T10:37:02.829240+00:00",
+ "generated": "2026-12-23T10:38:53.850145+00:00",
  "log": [
   "de Berlin handwerk: FEHLER Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
   "de Hamburg praxis: 0 neu",
-  "us Austin, Texas handwerk: 0 neu",
+  "us Austin, Texas handwerk: 3 neu",
   "us Denver, Colorado dienstleister: FEHLER Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
-  "uk Manchester gastro: FEHLER Overpass nicht erreichbar: Expecting value: line 1 column 1 (char 0)",
+  "uk Manchester gastro: 0 neu",
   "au Brisbane immobilien: 0 neu"
  ],
  "leads": [
@@ -44,6 +44,60 @@
    "lat": -27.4888636,
    "lon": 153.0361489,
    "_ts": 1797277964.345328
+  },
+  {
+   "firma": "Tarrytown Roofing",
+   "telefon": "+1-512-777-1219",
+   "email": "wolfgang@tarrytownroofing.com",
+   "website": "https://tarrytownroofing.com",
+   "branche": "handwerk",
+   "markt": "us",
+   "land": "USA",
+   "stadt": "Austin",
+   "sprache": "en",
+   "quelle": "osm:node/14467895069",
+   "typ": "roofer",
+   "neu": false,
+   "notizen": "Typ: roofer\nAdresse: West 6th Street 1717, Austin",
+   "lat": 30.2755759,
+   "lon": -97.7653211,
+   "_ts": 1798022333.850138
+  },
+  {
+   "firma": "Barton Creek Deck Builders",
+   "telefon": "+1-512-593-8340",
+   "email": "",
+   "website": "https://bartoncreekdeckbuilders.com/",
+   "branche": "handwerk",
+   "markt": "us",
+   "land": "USA",
+   "stadt": "Austin",
+   "sprache": "en",
+   "quelle": "osm:node/14473123119",
+   "typ": "carpenter",
+   "neu": false,
+   "notizen": "Website but no public email – check site on mobile\nTyp: carpenter\nAdresse: Bee Caves Road 8701, Austin",
+   "lat": 30.3154273,
+   "lon": -97.8595442,
+   "_ts": 1798022333.850138
+  },
+  {
+   "firma": "JP Exteriors",
+   "telefon": "737-201-0992",
+   "email": "",
+   "website": "https://jpexteriorstx.com/",
+   "branche": "handwerk",
+   "markt": "us",
+   "land": "USA",
+   "stadt": "Austin",
+   "sprache": "en",
+   "quelle": "osm:node/14511522367",
+   "typ": "roofer",
+   "neu": false,
+   "notizen": "Website but no public email – check site on mobile\nTyp: roofer\nAdresse: 8906 Wall St, #201, Austin",
+   "lat": 30.3420674,
+   "lon": -97.6714524,
+   "_ts": 1798022333.850138
   }
  ]
 }
