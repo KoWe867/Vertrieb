@@ -1,32 +1,14 @@
 {
- "generated": "2026-12-24T10:49:15.440910+00:00",
+ "generated": "2026-12-25T10:56:15.398522+00:00",
  "log": [
   "de Berlin handwerk: 0 neu",
-  "de Hamburg praxis: FEHLER Overpass nicht erreichbar: HTTP Error 504: Gateway Time-out",
+  "de Hamburg praxis: FEHLER Overpass nicht erreichbar: HTTP Error 429: Too Many Requests",
   "us Austin, Texas handwerk: 0 neu",
-  "us Denver, Colorado dienstleister: FEHLER Overpass nicht erreichbar: HTTP Error 504: Gateway Timeout",
-  "uk Manchester gastro: 0 neu",
+  "us Denver, Colorado dienstleister: 0 neu",
+  "uk Manchester gastro: FEHLER Overpass nicht erreichbar: HTTP Error 429: Too Many Requests",
   "au Brisbane immobilien: 0 neu"
  ],
  "leads": [
-  {
-   "firma": "Inspire Café",
-   "telefon": "+441618505717",
-   "email": "bookings@lev-inspire.org.uk",
-   "website": "https://www.lev-inspire.org.uk/eat-here/",
-   "branche": "gastro",
-   "markt": "uk",
-   "land": "United Kingdom",
-   "stadt": "Manchester",
-   "sprache": "en",
-   "quelle": "osm:node/1429281792",
-   "typ": "cafe",
-   "neu": false,
-   "notizen": "Typ: cafe\nAdresse: Stockport Road 747, Manchester",
-   "lat": 53.4479738,
-   "lon": -2.1914991,
-   "_ts": 1796928241.597835
-  },
   {
    "firma": "Rent My Property",
    "telefon": "+61 7 3816 1555",
